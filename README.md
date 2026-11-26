@@ -16,6 +16,7 @@ I build GTM systems and AI agents that lower CAC, grow pipeline and expand reven
 - Versioned marketing systems: prompt chains, eval rubrics, funnel math
 
 ### Recent writing
+- [The AI Shortlist Report, Wave 4: AI still tells your customers to shop at renewal](https://sandsdx.com/perspectives/executive/ai-tells-customers-to-shop-at-renewal/)
 - [What a customer harness is, and what HubSpot's refounding means for revenue teams](https://sandsdx.com/perspectives/executive/customer-harness/)
 - [How I run SandsDX on a GTM harness](https://sandsdx.com/perspectives/executive/gtm-harness/)
 - [How to evaluate a customer harness: 20 questions](https://sandsdx.com/perspectives/how-to/evaluate-customer-harness/)
