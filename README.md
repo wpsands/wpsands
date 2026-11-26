@@ -17,13 +17,12 @@ I build GTM systems and AI agents that lower CAC, grow pipeline and expand reven
 
 ### Recent writing
 - [The AI Shortlist Report, Wave 4: AI still tells your customers to shop at renewal](https://sandsdx.com/perspectives/executive/ai-tells-customers-to-shop-at-renewal/)
-- [What a customer harness is, and what HubSpot's refounding means for revenue teams](https://sandsdx.com/perspectives/executive/customer-harness/)
-- [How I run SandsDX on a GTM harness](https://sandsdx.com/perspectives/executive/gtm-harness/)
-- [How to evaluate a customer harness: 20 questions](https://sandsdx.com/perspectives/how-to/evaluate-customer-harness/)
-- [HubSpot's customer harness story, five days in](https://sandsdx.com/perspectives/executive/hubspot-customer-harness-story-sync/)
+- [The Repositioning Lag: why your pipeline still sells the old story](https://sandsdx.com/perspectives/executive/repositioning-lag/)
+- [The AI Shortlist Report, Wave 3: the AI gives different answers by company size](https://sandsdx.com/perspectives/executive/the-three-maps/)
+- [The AI Shortlist Report, Wave 2: the new Claude agrees with the new GPT more than with the old Claude](https://sandsdx.com/perspectives/executive/when-the-models-agree/)
 
 ### Stack
-- Instantly for cold email outreach and warmup
+- LangChain for building agent workflows, tool calling and LLM chains
 - Clay for B2B lead enrichment, intent signals and waterfall data
 - Firecrawl for web scraping, search and structured data extraction
 - Claude Code for development, prompt chaining and workflow automation
