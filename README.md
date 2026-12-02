@@ -10,6 +10,7 @@ In B2B SaaS GTM since 2007: a Microsoft preferred vendor (Office 365), Avalara, 
 - [Bravenger](https://github.com/wpsands/bravenger): a knowledge base that gives GTM agents company context from day one. [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7442225614771675136/) reached 14,886 members with 24,402 impressions, 96% outside my network. 13 stars, 5 forks.
 - [New Logo Growth](https://github.com/wpsands/newlogo-growth): a Claude Code agent that finds where new logo pipeline leaks and what to test first. Site: [newlogogrowth.ai](https://newlogogrowth.ai)
 - [Message Drift](https://msgdrift.com): finds where live website copy drifted from the positioning document
+- [entitydrift](https://github.com/wpsands/entitydrift): checks whether ChatGPT, Claude and Perplexity name your company, what they say when asked about you, and whether your public profiles tell one story
 - Public SEO, GEO and AEO frameworks and prompt libraries built to earn citations in AI answers
 - Outbound experiments driven by intent and behavioral signals
 - Agent playbooks for acquisition, activation and expansion
