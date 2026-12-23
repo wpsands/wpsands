@@ -2,7 +2,7 @@
 
 **Founder, SandsDX: GTM audits and advisory for B2B software companies changing strategy**
 
-SandsDX is a go-to-market diagnostics and advisory firm for B2B software companies changing strategy. The first engagement is a Gap Map: a two-week investigation of one priority buyer across message, targeting, sales motion and measurement. The client's team or delivery partner makes the changes.
+SandsDX is a go-to-market diagnostics and advisory firm for B2B software companies changing strategy. The first engagement is a [Gap Map](https://sandsdx.com/gap-map/?utm_source=github&utm_medium=referral&utm_campaign=profile): a two-week investigation of one priority buyer across message, targeting, sales motion and measurement. The client's team or delivery partner makes the changes. [Read a sample](https://sandsdx.com/gap-map/sample/?utm_source=github&utm_medium=referral&utm_campaign=profile).
 
 Before SandsDX I held GTM roles at Drift, ConnectWise, Blackbaud and Avalara, and led GTM for Office 365 as a Microsoft preferred vendor.
 
