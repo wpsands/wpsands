@@ -1,10 +1,10 @@
 # Page Sands
 
-**Founder, SandsDX: fractional GTM that rebuilds pipeline for B2B SaaS after a repositioning, a new category, or a move upmarket**
+**Founder, SandsDX: GTM audits and advisory for B2B software companies changing strategy**
 
-SandsDX is a fractional go-to-market consultancy that rebuilds pipeline for B2B SaaS companies after they reposition, enter a new category, or move upmarket. I find where the old story still runs, including what AI assistants tell buyers, with a two-week Gap Map, then build AI agents and workflows with the client's team to fix it.
+SandsDX is a go-to-market diagnostics and advisory firm for B2B software companies changing strategy. The first engagement is a Gap Map: a two-week investigation of one priority buyer across message, targeting, sales motion and measurement. The client's team or delivery partner makes the changes.
 
-In B2B SaaS GTM since 2007: a Microsoft preferred vendor (Office 365), Avalara, Blackbaud, Drift and ConnectWise.
+Before SandsDX I held GTM roles at Drift, ConnectWise, Blackbaud and Avalara, and led GTM for Office 365 as a Microsoft preferred vendor.
 
 ### What I'm shipping
 - [Bravenger](https://github.com/wpsands/bravenger): a knowledge base that gives GTM agents company context from day one. [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7442225614771675136/) reached 14,886 members with 24,402 impressions, 96% outside my network. 13 stars, 5 forks.
@@ -34,7 +34,7 @@ In B2B SaaS GTM since 2007: a Microsoft preferred vendor (Office 365), Avalara, 
 - PostHog for product analytics, funnels, retention and session data
 
 ### Contact
-Repositioned, entered a new category, or moved upmarket, and pipeline hasn't followed? Start at [sandsdx.com](https://sandsdx.com).
+Your strategy changed. What are buyers still hearing? Start at [sandsdx.com](https://sandsdx.com).
 
 - **X**: [@wpsands](https://x.com/wpsands)
 - **LinkedIn**: [linkedin.com/in/wpsands](https://linkedin.com/in/wpsands)
